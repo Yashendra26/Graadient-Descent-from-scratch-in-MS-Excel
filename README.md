@@ -92,7 +92,9 @@ Neural-Network-From-Scratch-Excel/
 ├── README.md
 │
 └── LICENSE
-Implementation
+
+```
+#Implementation
 
 The neural network training process consists of the following stages.
 
