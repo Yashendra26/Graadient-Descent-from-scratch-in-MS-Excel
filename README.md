@@ -73,16 +73,6 @@ Prediction (ŷ)
 
 ```
 
-*(Replace this section with an architecture diagram later.)*
-
-Example:
-
-```
-Images/architecture.png
-```
-
----
-
 # Project Structure
 
 ```
