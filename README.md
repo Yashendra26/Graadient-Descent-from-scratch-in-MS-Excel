@@ -92,3 +92,66 @@ Neural-Network-From-Scratch-Excel/
 ├── README.md
 │
 └── LICENSE
+Implementation
+
+The neural network training process consists of the following stages.
+
+1. Dataset
+
+The dataset is loaded into Excel and used as the training data.
+
+2. Weight Initialization
+
+Initial weights and biases are assigned before training begins.
+
+These parameters are updated after every epoch using Gradient Descent.
+
+3. Forward Propagation
+
+For every training example:
+
+Input is passed to the hidden layer
+Hidden layer computes weighted sums
+Activation function is applied
+Output layer generates the prediction
+4. Loss Calculation
+
+The prediction error is calculated using Mean Squared Error (MSE).
+
+The objective during training is to minimize this loss.
+
+5. Backpropagation
+
+Gradients are manually computed using the chain rule.
+
+Gradients are calculated for:
+
+Output layer weights
+Output layer bias
+Hidden layer weights
+Hidden layer biases
+
+No automatic differentiation libraries are used.
+
+6. Gradient Descent
+
+Weights are updated after every iteration using Gradient Descent.
+
+New Weight = Old Weight − Learning Rate × Gradient
+
+This process repeats until the loss decreases and the model converges.
+
+Excel Workbook
+
+The workbook is organized into multiple sections.
+
+Example:
+
+Dataset
+Parameters
+Forward Propagation
+Loss Calculation
+Backpropagation
+Weight Updates
+Training History
+Graphs
